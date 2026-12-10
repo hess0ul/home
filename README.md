@@ -77,5 +77,4 @@ flowchart LR
 
 - Assemble the end of the hallway and the two bedrooms.
 - Move the bathroom sensor so that it no longer sees the WC.
-- Add photos of the builds to the guides.
 </details>

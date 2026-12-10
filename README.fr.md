@@ -35,9 +35,9 @@ Tout passe par ESPHome et reste en local : aucune appli ni cloud de fabricant.
 
 | Dépôt | Ce que tu y trouves |
 |---|---|
-| [mmwave-presence-enclosures](https://github.com/hess0ul/mmwave-presence-enclosures) | les boîtiers à imprimer des capteurs 1 à 6, leurs guides de montage et leurs fichiers ESPHome |
-| [aqara-fp2-esphome](https://github.com/hess0ul/aqara-fp2-esphome) | les deux Aqara FP2 (7 et 8) flashés en ESPHome |
-| [home-assistant-config](https://github.com/hess0ul/home-assistant-config) | la carte du plan et les automatisations de lumière |
+| [mmwave-presence-enclosures](https://github.com/hess0ul/mmwave-presence-enclosures/blob/main/README.fr.md) | les boîtiers à imprimer des capteurs 1 à 6, leurs guides de montage et leurs fichiers ESPHome |
+| [aqara-fp2-esphome](https://github.com/hess0ul/aqara-fp2-esphome/blob/main/README.fr.md) | les deux Aqara FP2 (7 et 8) flashés en ESPHome |
+| [home-assistant-config](https://github.com/hess0ul/home-assistant-config/blob/main/README.fr.md) | la carte du plan et les automatisations de lumière |
 
 ## ⚠️ Limites connues
 
@@ -77,5 +77,4 @@ flowchart LR
 
 - Monter le fond de couloir et les deux chambres.
 - Déplacer le capteur de la salle de bain pour qu'il ne voie plus le WC.
-- Ajouter des photos des montages aux guides.
 </details>
