@@ -44,7 +44,6 @@ Tout passe par ESPHome et reste en local : aucune appli ni cloud de fabricant.
 - **Le WC et la salle de bain se confondent.** Leurs radars voient à travers la cloison. C'est le défaut principal de l'installation.
 - **Un radar voit à travers les cloisons fines et les portes ouvertes.** Chaque pièce demande un réglage, et il ne suffit pas toujours.
 - **Les FP2 voient des reflets** dans la baie vitrée et sur le métal.
-- **Le plafonnier Zigbee du couloir décroche du réseau** plusieurs fois par jour, sans cause trouvée.
 - **Trois capteurs sur huit ne sont pas encore posés** : le fond du couloir et les deux chambres.
 
 Chaque dépôt détaille ses propres limites et ce qui pourrait les corriger.

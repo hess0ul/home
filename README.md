@@ -44,7 +44,6 @@ Everything goes through ESPHome and stays local: no manufacturer app or cloud.
 - **The WC and the bathroom get mixed up.** Their radars see through the partition. It is the main flaw of the setup.
 - **A radar sees through thin partitions and open doors.** Each room needs tuning, and tuning is not always enough.
 - **The FP2 see reflections** in the glass door and on metal.
-- **The Zigbee ceiling light of the hallway drops off the network** several times a day, with no cause found.
 - **Three sensors out of eight are not installed yet**: the end of the hallway and the two bedrooms.
 
 Each repository details its own limits and what could fix them.
